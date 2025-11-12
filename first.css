@@ -8,6 +8,7 @@ body {
   min-height: 100vh;
   background: linear-gradient(to bottom, #0b0b2b, #1b2735 70%, #090a0f);
   overflow: hidden;
+  display: flex;
 }
 
 .stars {
@@ -93,4 +94,14 @@ body {
     27vw 88vh 1px white, 35vw 72vh 2px white, 43vw 85vh 1px white,
     51vw 92vh 2px white, 59vw 78vh 1px white;
   animation: twinkle 6s infinite linear reverse;
+}
+
+img{
+    margin: auto;
+    max-width: 80vw;
+    max-height: 80vh;
+    width: auto;
+    height: auto;
+    z-index: 0;
+    border-radius: 1rem;
 }
